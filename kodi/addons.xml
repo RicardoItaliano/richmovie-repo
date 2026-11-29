@@ -12,7 +12,7 @@
 
 <addon
         id="plugin.video.richmovie"
-        version="4.5.7"
+        version="4.5.8"
         name="RichMovie"
         provider-name="Richie"
         icon="icon.png"
@@ -105,6 +105,7 @@
         <license>MIT</license>
 
         <changelog lang="cs">
+            v4.5.8 &#x2013; Hledání pokračování bez prvního dílu (29.11.2026)&#xA;&#x2022; Když hledáš druhý (třetí…) díl filmu, ve výpisu už nebudou soubory prvního dílu &#x2013; třeba u „Sestra v akci 2“ se dřív nahoře objevila jednička z roku 1992.&#xA;&#x2022; Díly seriálů pojmenované „s03.e10“ se už nepletou mezi filmy.<br/>
             v4.5.7 &#x2013; Vánoce: přesnější seriály (28.11.2026)&#xA;&#x2022; The Office: vánoční díly podle správného číslování (dřív se mezi nimi objevily čtyři obyčejné díly).&#xA;&#x2022; Seriál nebo film, který si RichMovie kdysi spletl s jiným titulem stejného jména (třeba Comeback), se opraví sám.&#xA;&#x2022; Hodnocení u opravených titulů je zaokrouhlené (7.4, ne 7.412).<br/>
             v4.5.6 &#x2013; Vánoce 2026 (28.11.2026)&#xA;&#x2022; Vánoční režim začíná už v sobotu před 1. adventní nedělí a vydrží do Tří králů.&#xA;&#x2022; Nový rozcestník Vánoce: každý adventní týden tip na jinou polici (pohádky, sváteční klasiky, zahraniční vánoční filmy), na Štědrý den tip na celý den.&#xA;&#x2022; Vánoční díly seriálů zvlášť &#x2013; Simpsonovi, Přátelé, Teorie velkého třesku, Pat a Mat, Bluey a další; seriály, které sleduješ, jsou nahoře.&#xA;&#x2022; Tvoje vánoční sezóna: kolik vánočních filmů a dílů máš letos za sebou.&#xA;&#x2022; Jednou za adventní týden krátké upozornění s tipem týdne.&#xA;&#x2022; Filmy, které katalog dřív hlásil jako nenalezené (třeba Dalskabáty, hříšná ves), mají plakát i popis.&#xA;&#x2022; Upozornění a menu už místo obrázků neukazují obdélníky; čeština počtů opravená (21 dní, ne 21 den).<br/>
             v4.5.5 &#x2013; Hledání se po načtení podrobností nevrací na začátek (25.11.2026)&#xA;&#x2022; Když hledání filmu nebo seriálu najde jediný výsledek a ukáže rovnou streamy, doplnění podrobností o streamech (kvalita, zvuk, titulky) už znovu neotevře okno pro zadání názvu &#x2013; výpis se jen tiše obnoví a ty pokračuješ ve výběru.&#xA;&#x2022; Totéž po návratu z přehrávání do výsledků hledání.&#xA;&#x2022; Když se RichMovie po návratu do hledání zeptá na název znovu, Escape tě vrátí k posledním výsledkům – už nevyhodí z RichMovie.&#xA;&#x2022; Doporučený film, ke kterému chybí údaje z TMDb, se rovnou vyhledá podle názvu – dřív se místo toho otevřelo okno pro zadání názvu.<br/>
