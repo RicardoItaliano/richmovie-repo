@@ -12,7 +12,7 @@
 
 <addon
         id="plugin.video.richmovie"
-        version="4.5.8"
+        version="4.5.9"
         name="RichMovie"
         provider-name="Richie"
         icon="icon.png"
@@ -105,6 +105,7 @@
         <license>MIT</license>
 
         <changelog lang="cs">
+            v4.5.9 &#x2013; Méně chyb a méně marného klikání (11.12.2026)&#xA;&#x2022; Když Webshare přestane brát tvoje přihlášení, RichMovie se přihlásí znovu sám &#x2013; dřív místo filmu naskakovala jedna chyba za druhou, dokud ses nepřihlásil ručně.&#xA;&#x2022; Soubor, který Webshare smazal, už nezůstává ve výsledcích hledání a když jinou verzi zatím nemáme, řekneme to rovnou místo „vyber jinou verzi“.&#xA;&#x2022; Filmy a seriály v kolekcích se po výpadku TMDb už nepřepínají tam a zpět.&#xA;&#x2022; Filmotéka z NASu zase ukazuje správné žánry (dřív se rozpadly na jednotlivá písmena).<br/>
             v4.5.8 &#x2013; Hledání pokračování bez prvního dílu (29.11.2026)&#xA;&#x2022; Když hledáš druhý (třetí…) díl filmu, ve výpisu už nebudou soubory prvního dílu &#x2013; třeba u „Sestra v akci 2“ se dřív nahoře objevila jednička z roku 1992.&#xA;&#x2022; Díly seriálů pojmenované „s03.e10“ se už nepletou mezi filmy.<br/>
             v4.5.7 &#x2013; Vánoce: přesnější seriály (28.11.2026)&#xA;&#x2022; The Office: vánoční díly podle správného číslování (dřív se mezi nimi objevily čtyři obyčejné díly).&#xA;&#x2022; Seriál nebo film, který si RichMovie kdysi spletl s jiným titulem stejného jména (třeba Comeback), se opraví sám.&#xA;&#x2022; Hodnocení u opravených titulů je zaokrouhlené (7.4, ne 7.412).<br/>
             v4.5.6 &#x2013; Vánoce 2026 (28.11.2026)&#xA;&#x2022; Vánoční režim začíná už v sobotu před 1. adventní nedělí a vydrží do Tří králů.&#xA;&#x2022; Nový rozcestník Vánoce: každý adventní týden tip na jinou polici (pohádky, sváteční klasiky, zahraniční vánoční filmy), na Štědrý den tip na celý den.&#xA;&#x2022; Vánoční díly seriálů zvlášť &#x2013; Simpsonovi, Přátelé, Teorie velkého třesku, Pat a Mat, Bluey a další; seriály, které sleduješ, jsou nahoře.&#xA;&#x2022; Tvoje vánoční sezóna: kolik vánočních filmů a dílů máš letos za sebou.&#xA;&#x2022; Jednou za adventní týden krátké upozornění s tipem týdne.&#xA;&#x2022; Filmy, které katalog dřív hlásil jako nenalezené (třeba Dalskabáty, hříšná ves), mají plakát i popis.&#xA;&#x2022; Upozornění a menu už místo obrázků neukazují obdélníky; čeština počtů opravená (21 dní, ne 21 den).<br/>
