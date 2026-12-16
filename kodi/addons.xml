@@ -12,7 +12,7 @@
 
 <addon
         id="plugin.video.richmovie"
-        version="4.5.10"
+        version="4.5.11"
         name="RichMovie"
         provider-name="Richie"
         icon="icon.png"
@@ -105,6 +105,7 @@
         <license>MIT</license>
 
         <changelog lang="cs">
+            v4.5.11 &#x2013; Rychlejší hledání dílů a vánoční díly i po aktualizaci (16.12.2026)&#xA;&#x2022; Hledání dílu seriálu, který už sleduješ, je rychlejší: údaje o seriálu si RichMovie pamatuje pro celé Kodi a už je nestahuje u každého dílu znovu. Nejvíc to poznáš na pomalém připojení, třeba ve vlaku.&#xA;&#x2022; Vánoční díly pokračují dalším vánočním dílem i na zařízení, které mělo chvíli starší verzi RichMovie &#x2013; dřív se po aktualizaci mohl pustit obyčejný další díl seriálu.<br/>
             v4.5.10 &#x2013; Vánoční díly jeden za druhým (12.12.2026)&#xA;&#x2022; Když si pustíš vánoční díl seriálu z Vánoc, po jeho konci naskočí další VÁNOČNÍ díl téhož seriálu &#x2013; dřív se pustil obyčejný další díl (Simpsonovi S01E01 &#x2192; S01E02). Po posledním vánočním dílu se nic dalšího samo nespustí.&#xA;&#x2022; Vánoční díl puštěný mimo pořadí už nepřepíše Pokračovat seriálu: dál nabízí díl, na kterém jsi v seriálu skončil.&#xA;&#x2022; Plakáty a popisy v kolekcích po krátkém výpadku spojení už nezmizí na celý týden.<br/>
             v4.5.9 &#x2013; Méně chyb a méně marného klikání (11.12.2026)&#xA;&#x2022; Když Webshare přestane brát tvoje přihlášení, RichMovie se přihlásí znovu sám &#x2013; dřív místo filmu naskakovala jedna chyba za druhou, dokud ses nepřihlásil ručně.&#xA;&#x2022; Soubor, který Webshare smazal, už nezůstává ve výsledcích hledání a když jinou verzi zatím nemáme, řekneme to rovnou místo „vyber jinou verzi“.&#xA;&#x2022; Filmy a seriály v kolekcích se po výpadku TMDb už nepřepínají tam a zpět.&#xA;&#x2022; Filmotéka z NASu zase ukazuje správné žánry (dřív se rozpadly na jednotlivá písmena).<br/>
             v4.5.8 &#x2013; Hledání pokračování bez prvního dílu (29.11.2026)&#xA;&#x2022; Když hledáš druhý (třetí…) díl filmu, ve výpisu už nebudou soubory prvního dílu &#x2013; třeba u „Sestra v akci 2“ se dřív nahoře objevila jednička z roku 1992.&#xA;&#x2022; Díly seriálů pojmenované „s03.e10“ se už nepletou mezi filmy.<br/>
