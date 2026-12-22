@@ -12,7 +12,7 @@
 
 <addon
         id="plugin.video.richmovie"
-        version="4.5.13"
+        version="4.5.14"
         name="RichMovie"
         provider-name="Richie"
         icon="icon.png"
@@ -23,8 +23,8 @@
          (requests, urllib3, certifi, idna, chardet) jsou vendorovane v
          resources/lib/vendor/. Stream.resolver dead code smazan. Python
          zavislosti zadne externi — xbmc.python (Kodi runtime), richsubtitles
-         (z naseho repa) a od 4.1.2 binarni prehravac inputstream.adaptive
-         z OFICIALNIHO repozitare Kodi (Televize; YouTube DASH ho pouzije take). -->
+         (z naseho repa). Prehravac inputstream.adaptive (Televize, YouTube DASH)
+         je od 4.5.14 volitelny — viz nize. -->
     <requires>
         <!-- Kodi Python API (Kodi runtime, zero fetch) -->
         <import addon="xbmc.python" version="3.0.0" />
@@ -32,14 +32,13 @@
         <!-- Titulkova sluzba RichSubtitles (z richmovie-repo, ne externi) -->
         <import addon="service.subtitles.richsubtitles" version="1.0.0" />
 
-        <!-- 4.1.2 (08.11.2026): přehrávač živého vysílání. Bez něj hraje Televizi FFmpeg Kodi: na Androidu konec po ~25 s,
-             jediná varianta 11 Mbit/s, přehozené zvukové stopy (Chromecast Petry). Android ho v balíčku NEMÁ
-             (4.1.1: `System.HasAddon` = False). Kodi ho při instalaci / aktualizaci RichMovie stáhne z OFICIÁLNÍHO
-             repozitáře podle platformy a vypnutý zapne (Kodi Omega `AddonInstaller.cpp` CheckDependencies → EnableAddon,
-             `AddonRepos.cpp` FindDependency → oficiální verze). Oficiální repo nabízí 19.0.7 (Kodi 19) a 21.5.25 (Kodi 21)
-             pro windows / android-armv7 / android-aarch64 / osx (ověřeno 08.11.2026); 19.0.0 = nejstarší Kodi rodiny
-             (19.4 / 19.5 na Windows). `minversion` ISA nedeklaruje → splní ho 19, 20 i 21. -->
-        <import addon="inputstream.adaptive" version="19.0.0" />
+        <!-- Přehrávač živého vysílání (Televize). Bez něj hraje FFmpeg Kodi: na Androidu konec po ~25 s, jediná varianta
+             11 Mbit/s, přehozené zvukové stopy (08.11.2026). Android ho v balíčku NEMÁ. 4.1.2–4.5.13 byl povinný a
+             22.12.2026 kvůli tomu nešlo RichMovie na čistém Kodi vůbec nainstalovat („dependency could not be
+             satisfied“ — seznam oficiálního repozitáře ještě nebyl stažený). Od 4.5.14 VOLITELNÝ: Televize si ho
+             doinstaluje při prvním otevření (`richmovie_livetv_ui.install_isa_for_viewer`). 19.0.0 = nejstarší Kodi
+             rodiny; splní ho 19, 20 i 21. -->
+        <import addon="inputstream.adaptive" version="19.0.0" optional="true" />
     </requires>
 
     <!-- ========== ENTRY POINT (PLUGIN GUI) ========== -->
@@ -105,6 +104,7 @@
         <license>MIT</license>
 
         <changelog lang="cs">
+            v4.5.14 &#x2013; Přihlášení, které řekne pravdu (22.12.2026)&#xA;&#x2022; Změnil sis heslo k Webshare? RichMovie to pozná a rovnou nabídne zadat nové. Dřív mohlo tvrdit „Webshare neodpovídá“.&#xA;&#x2022; Po špatném heslu si ho můžeš tlačítkem ukázat a opravit, místo abys ho psal celé znovu.&#xA;&#x2022; Přihlášení z Nastavení se vždycky uloží a hned ověří. Když něco nejde, uvidíš krátký kód, stačí ho poslat.&#xA;&#x2022; RichMovie jde nainstalovat i na úplně čisté Kodi; přehrávač Televize se doinstaluje, až Televizi otevřeš.&#xA;&#x2022; Když při spuštění spadne jen spojení se zdrojem, RichMovie to hned samo zkusí ještě jednou. Další díl tak nezůstane viset.&#xA;&#x2022; Opravený „Reset nastavení“.<br/>
             v4.5.13 &#x2013; Po probuzení zařízení (21.12.2026)&#xA;&#x2022; Když zařízení po rozsvícení ještě nemá internet, RichMovie počká a rozkoukaný díl nebo film pustí samo od místa, kde jsi skončil, jakmile se připojí (okno Kodi „Přehrávání selhalo“ přitom samo zavře). Dřív se ukázala chyba „Stream se nespustil – zkus jinou verzi“.&#xA;&#x2022; Klik na Pokračovat nebo na stream bez internetu chvíli počká (průběh vpravo nahoře, Zpět čekání zruší) a pustí to, až bude připojení. Když internet nepřijde, řekne to po pravdě místo „zkus jinou verzi“.<br/>
             v4.5.12 &#x2013; Jiný stream z Pokračovat (16.12.2026)&#xA;&#x2022; V Pokračovat je v nabídce (podrž OK) nová volba „Vybrat jiný stream“: otevře nabídku streamů a vybraný stream naváže tam, kde jsi skončil. Hodí se, když jsi začal na pomalém připojení v nižší kvalitě a doma chceš lepší.&#xA;&#x2022; Když se RichMovie nepřihlásí, hláška teď zmíní i nedávnou změnu hesla k Webshare a poradí, co napsat Richiemu.<br/>
             v4.5.11 &#x2013; Rychlejší hledání dílů a vánoční díly i po aktualizaci (16.12.2026)&#xA;&#x2022; Hledání dílu seriálu, který už sleduješ, je rychlejší: údaje o seriálu si RichMovie pamatuje pro celé Kodi a už je nestahuje u každého dílu znovu. Nejvíc to poznáš na pomalém připojení, třeba ve vlaku.&#xA;&#x2022; Vánoční díly pokračují dalším vánočním dílem i na zařízení, které mělo chvíli starší verzi RichMovie &#x2013; dřív se po aktualizaci mohl pustit obyčejný další díl seriálu.<br/>
